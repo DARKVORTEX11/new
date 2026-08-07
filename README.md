@@ -5,4 +5,4 @@
 * Manu Kaul
 
 ## Objective
-* To practice and familiarize ourselves with git and github in a save and user-friendly environment
+* To practice Git and GitHub workflows in a safe and collaborative environment while learning version control fundamentals.
